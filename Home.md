@@ -5,6 +5,7 @@ TODO:
     - Move the message log to the bottom?
     - Add scrollbars
 - Add a user count at the top right (gikopoi style)
+- Now, when a user is moving, his new position is sent to the server once every 10 frames. it might be good to send an update when the movement stops, too, to avoid going out of sync.
 - Make the only room we have now look less ugly
 - Make decent 3d models for the avatars
 - Make a convenient way to model several rooms. For example:
