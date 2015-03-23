@@ -13,6 +13,9 @@
         - drawToScene(scene)
         - removeFromScene(scene) -> before changing room?
     - Make various subclasses of Room that implement a specific room
+    - Alternatively, come up with an XML(?) map format?
+        - for each square, define for each side, if there's a wall, its height and texture
+        - or just make a list of the objects in the room (either cubes or .obj models), plus a list of "walkable" areas, defined as squares...
 
 TODO (further in the future):
 - Look into WebRTC for audio and video streaming
