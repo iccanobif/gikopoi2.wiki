@@ -2,8 +2,8 @@
 - Add chat textbox
 - Some method for quickly adding new users to the map when someone connects (client receives server_new_user_login from server)
 
- # OLD TODOs
-## They're mostly useless, as now we'll be using maf's front-end instead of three.js
+ ## OLD TODOs
+### They're mostly useless, as now we'll be using maf's front-end instead of three.js
 - Make the character movements smooth interpolating with tween.js (or something equivalent)
 - Make the chat features actually usable:
     - Move the message log to the bottom?
