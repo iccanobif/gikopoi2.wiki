@@ -1,5 +1,5 @@
 ## Client:
-- Cache the characters' sprites, keep them in memory
+- Mobile phones disconnect the websocket when the screen goes dark, and as soon as they reconnect, the server will send the full user list but the client won't clean up the existing users.. fix that
 
  ## OLD TODOs
 ### They're mostly useless, as now we'll be using maf's front-end instead of three.js
