@@ -1,5 +1,5 @@
 ## Client:
-- When other people disconnect, remove the user from the map
+- Cache the characters' sprites, keep them in memory
 
  ## OLD TODOs
 ### They're mostly useless, as now we'll be using maf's front-end instead of three.js
