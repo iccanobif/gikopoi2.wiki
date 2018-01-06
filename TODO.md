@@ -1,6 +1,5 @@
 ## Client:
-- Add chat textbox
-- Some method for quickly adding new users to the map when someone connects (client receives server_new_user_login from server)
+- When other people disconnect, remove the user from the map
 
  ## OLD TODOs
 ### They're mostly useless, as now we'll be using maf's front-end instead of three.js
