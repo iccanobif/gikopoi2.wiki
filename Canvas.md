@@ -1,4 +1,4 @@
-Some useful links:
+Some useful links about performance:
 * https://www.html5rocks.com/en/tutorials/canvas/performance/
 * https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas
 
